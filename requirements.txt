@@ -1,0 +1,10 @@
+# Python 3.11+ (CPU-only, no GPU required)
+# Setup: python -m venv .venv && .venv/bin/pip install -r requirements.txt && .venv/bin/pip install -e . --no-deps
+numpy>=1.26
+pandas>=2.1
+pyarrow>=14.0
+scipy>=1.11
+scikit-learn>=1.4
+statsmodels>=0.14
+psutil>=5.9
+pytest>=8.0
